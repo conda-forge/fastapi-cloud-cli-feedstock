@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.28.0"
+  version: "0.29.2"
 
 package:
   name: fastapi-cloud-cli
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/fastapilabs/fastapi-cloud-cli/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 813996daab417569e0e86abeb0b09cf3b43483aa03393d8adc366bd2da7191f9
+  sha256: d8feb04a80f54edc6da3bc1e841aa9ce0adaadca9582eeadb11641a89c35ae12
 
 build:
   number: 0
@@ -18,7 +18,7 @@ build:
 
 requirements:
   host:
-    - python ${{ python_min }}.* 
+    - python ${{ python_min }}.*
     - pdm-backend
     - pip
   run:
